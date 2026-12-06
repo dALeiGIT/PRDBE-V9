@@ -9,7 +9,7 @@ year: 2026
 journal: "Chaos, Solitons & Fractals"
 type: software
 license: MIT
-repository-code: "https://github.com/REPLACE-WITH-YOUR-HANDLE/PRDBE-V9"
+repository-code: "https://github.com/dALeiGIT/PRDBE-V9"
 keywords:
   - persistent homology
   - higher-order interactions
