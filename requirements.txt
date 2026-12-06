@@ -1,0 +1,10 @@
+# Python 3.10+
+numpy>=1.24
+scipy>=1.10
+scikit-learn>=1.2
+matplotlib>=3.7
+pandas>=2.0
+gudhi>=3.8
+mne>=1.5
+torch>=2.0
+transformers>=4.30

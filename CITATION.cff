@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the manuscript."
+title: "Structure precedes substrate: higher-order topology of multi-agent interaction is invariant across neural, artificial and physical systems"
+authors:
+  - family-names: Zhang
+    given-names: Lei
+    orcid: "https://orcid.org/0009-0001-2956-3494"
+year: 2026
+journal: "Chaos, Solitons & Fractals"
+type: software
+license: MIT
+repository-code: "https://github.com/REPLACE-WITH-YOUR-HANDLE/PRDBE-V9"
+keywords:
+  - persistent homology
+  - higher-order interactions
+  - multi-agent coupling
+  - cross-substrate universality
