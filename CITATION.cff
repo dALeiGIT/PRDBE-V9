@@ -9,6 +9,8 @@ year: 2026
 journal: "Chaos, Solitons & Fractals"
 type: software
 license: MIT
+version: 9.0.0
+date-released: 2026-12-06
 repository-code: "https://github.com/dALeiGIT/PRDBE-V9"
 keywords:
   - persistent homology
